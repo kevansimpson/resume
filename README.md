@@ -6,7 +6,7 @@
 
 ## Links
 - [Resume (PDF)](https://github.com/kevansimpson/resume/blob/main/Kevan_Simpson_Resume.pdf)
-- [Resume (HTML)](https://github.com/kevansimpson/resume/blob/main/Kevan_Simpson_Resume.html)
+- [Resume (HTML)](https://kevansimpson.github.io/resume/Kevan_Simpson_Resume.html)
 - [Wiki Resume](https://github.com/kevansimpson/resume/wiki)
 
 ## Values
