@@ -5,8 +5,8 @@
 - Articulate communicator with effective writing skills, presentation experience.
 
 ## Links
-- [Resume (PDF)](https://github.com/kevansimpson/resume/blob/main/Kevan%20Simpson%20-%20Resume.pdf)
-- [Resume (HTML)](https://github.com/kevansimpson/resume/blob/main/Kevan%20Simpson%20-%20Resume.html)
+- [Resume (PDF)](https://github.com/kevansimpson/resume/blob/main/Kevan_Simpson_Resume.pdf)
+- [Resume (HTML)](https://github.com/kevansimpson/resume/blob/main/Kevan_Simpson_Resume.html)
 - [Wiki Resume](https://github.com/kevansimpson/resume/wiki)
 
 ## Values
